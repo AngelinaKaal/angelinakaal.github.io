@@ -131,10 +131,22 @@ body {
     gap: 2rem;
 }
 
-#ProfileSketch > img {
+#ProfileSketch > .profile-photo {
+    position: relative;
     width: 200px;
     height: 200px;
     flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.profile-photo img {
+    position: absolute;
+    top: -10%;
+    left: -20%;
+    display: block;
+    width: 140%;
+    height: 140%;
     object-fit: cover;
 }
 
