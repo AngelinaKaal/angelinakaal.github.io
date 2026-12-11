@@ -28,6 +28,7 @@
         <select id="raceSelect" class="form-select selection-select" aria-label="Choose a race">
           <option value="" selected disabled>Select a race</option>
           <option>Beast Kin</option>
+          <option>Blessed form</option>
           <option>Demon</option>
           <option>Draconic</option>
           <option>Dwarf</option>
@@ -69,7 +70,7 @@
       ["green folk", "Green Folk"],
       ["naga", "Naga"],
       ["short folk", "Short Folk"],
-      ["blessed form", null],
+      ["blessedform", "Blessed form"],
       ["werebeast", "Were-beast"],
       ["fey", "Fey"],
       ["ghost", "Ghost"],
@@ -81,6 +82,7 @@
     ]);
     const raceImageFiles = new Map([
       ["Beast Kin", ["Beast-Kin.png"]],
+      ["Blessed form", ["Blessed-Form.png", "Blessed-Form-2.jpg"]],
       ["Demon", ["Demon.png"]],
       ["Draconic", ["Draconic.png"]],
       ["Dwarf", ["Dwarf.png", "Dwarf-2.jpg"]],
@@ -98,6 +100,9 @@
       ["Vampire", ["Vampire.png", "Vampire-2.jpg"]],
       ["Were-beast", ["Were-Beast.png", "Werebeast-2.jpg"]],
       ["Witch", ["Witch.png", "Witch.jpg"]]
+    ]);
+    const raceImageFolders = new Map([
+      ["Blessed form", "Skills"]
     ]);
     const sectionNames = new Map([
       ["general description", "General Description"],
@@ -199,11 +204,12 @@
 
       const imageFiles = raceImageFiles.get(raceName);
       if (imageFiles) {
+        const imageFolder = raceImageFolders.get(raceName) || "Races";
         const images = document.createElement("div");
         images.className = "selection-images";
         for (const [index, imageFile] of imageFiles.entries()) {
           const image = document.createElement("img");
-          image.src = `../Images/Races/${imageFile}`;
+          image.src = `../Images/${imageFolder}/${imageFile}`;
           image.alt = imageFiles.length > 1 ? `${raceName} image ${index + 1}` : raceName;
           images.append(image);
         }

@@ -217,7 +217,7 @@ B Rank: +1 rank Sneak, +1 rank Persuade, +1 rank Entertain, +1 rank Decorum
 A Rank: +1 rank Ranged, +1 rank Insight, + +10 relation short folk, +1 rank Lore Gamma
 S Rank: +5 spirit tears/month, +2 rank(?) Guidance, +10 relation short folk, +1 rank Streetwise
 
-Blessed form
+BlessedForm
 General Description
 People with this trait are not a race, they are a group, they are... blessed.
 This blessing can come from the gods, spirits and some scholars suggest even something that lies outside the stars entirely. While there aren't many, most of them have risen to prominence and fame. Each of these blessed are known for their insight into their fellows as they seem to 'feel' what others are thinking. Animals likewise seem to also like these individuals. When they become more and more powerful, they can sometimes sprout wings and fly like birds. It is not a mystery that many temples have done everything they can to bind these charismatic people to them, hopefully furthering their own goal in the world. As these blessed ones seem to be often touched by some divine, spiritual or eldritch light, they are noticeably weaker against shadow magic and its effects.
@@ -229,7 +229,7 @@ Ranks
 D Rank: +1 rank Insight, +1 rank Melee, +1 rank Condition, +1 rank Lore Alpha
 C Rank: +1 rank Insight, +1 rank Conflict Handling, +1 rank Decorum, +1 rank Lore Alpha
 B Rank: +1 rank Insight, +1 rank Conflict Handling, + D-rank Light Magic, , +1 rank Lore Gamma
-A Rank: +1 rank Insight, +1 rank Conflict Handling, +1 rank Healing Magic, +1 Flight
+A Rank: +1 rank Insight, +1 rank Conflict Handling, +1 rank Healing Magic, +1 Flight(angel)
 S Rank: +1 rank Insight, +1 rank Conflict Handling, +1 rank Animal Handling, +1 rank Persuade, +1 rank Medical, +2 rank Decorum, +10 Damage Soak
 
 Werebeast

@@ -142,6 +142,8 @@
       }
       .shelf-bought-items-main {
         align-items: flex-start;
+        flex-direction: column;
+        gap: 1.5rem;
       }
       #giftedItemsTables {
         width: min(100%, 90rem);
@@ -149,7 +151,8 @@
         margin: 0 auto;
       }
       .shelf-bought-items-table {
-        width: min(100%, 90rem);
+        width: 100%;
+        max-width: 90rem;
         margin: 0 auto;
       }
       .gifted-items-table {
@@ -400,20 +403,19 @@
           border-collapse: separate;
           border-spacing: 0;
         }
-        .shelf-bought-items-table tr:first-child {
-          display: none;
-        }
-        .shelf-bought-items-table tr:not(:first-child) {
+        .shelf-bought-items-crafting-table tr {
           display: flex;
           flex-direction: column;
+          width: 100%;
           margin-bottom: 0.75rem;
           border: 1px solid #00070f;
           background-color: #f5f7fa;
         }
-        .shelf-bought-items-table tr.TableIllegal {
-          background-color: #f9a7a7;
+        .shelf-bought-items-crafting-table tbody {
+          display: block;
+          width: 100%;
         }
-        .shelf-bought-items-table tr:not(:first-child) th {
+        .shelf-bought-items-crafting-table th {
           display: block;
           width: 100%;
           padding: 0.625rem 0.75rem;
@@ -421,18 +423,11 @@
           text-align: left;
           overflow-wrap: anywhere;
         }
-        .shelf-bought-items-table tr:not(:first-child) th:nth-child(1) {
-          order: 1;
-          font-size: 1rem;
-          overflow-wrap: normal;
-          word-break: normal;
-        }
-        .shelf-bought-items-table tr:not(:first-child) th:nth-child(2) {
-          order: 3;
+        .shelf-bought-items-crafting-table th + th {
           border-top: 1px solid #c5ced8;
           font-weight: 400;
         }
-        .shelf-bought-items-table tr:not(:first-child) th:nth-child(2)::before {
+        .shelf-bought-items-crafting-table th::before {
           display: block;
           margin-bottom: 0.2rem;
           font-size: 0.75rem;
@@ -440,10 +435,59 @@
           text-transform: uppercase;
           color: #4b5563;
         }
-        .shelf-bought-items-table tr:not(:first-child) th:nth-child(2)::before {
+        .shelf-bought-items-crafting-table th:nth-child(1)::before {
+          content: "Item";
+        }
+        .shelf-bought-items-crafting-table th:nth-child(2)::before {
+          content: "Crafting";
+        }
+        .shelf-bought-items-crafting-table th:nth-child(3)::before {
+          content: "Cost";
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:first-child {
+          display: none;
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:not(:first-child) {
+          display: flex;
+          flex-direction: column;
+          margin-bottom: 0.75rem;
+          border: 1px solid #00070f;
+          background-color: #f5f7fa;
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr.TableIllegal {
+          background-color: #f9a7a7;
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:not(:first-child) th {
+          display: block;
+          width: 100%;
+          padding: 0.625rem 0.75rem;
+          border: 0;
+          text-align: left;
+          overflow-wrap: anywhere;
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:not(:first-child) th:nth-child(1) {
+          order: 1;
+          font-size: 1rem;
+          overflow-wrap: normal;
+          word-break: normal;
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:not(:first-child) th:nth-child(2) {
+          order: 3;
+          border-top: 1px solid #c5ced8;
+          font-weight: 400;
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:not(:first-child) th:nth-child(2)::before {
+          display: block;
+          margin-bottom: 0.2rem;
+          font-size: 0.75rem;
+          font-weight: 700;
+          text-transform: uppercase;
+          color: #4b5563;
+        }
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:not(:first-child) th:nth-child(2)::before {
           content: "Effect";
         }
-        .shelf-bought-items-table tr:not(:first-child) th:nth-child(3) {
+        .shelf-bought-items-table:not(.shelf-bought-items-crafting-table) tr:not(:first-child) th:nth-child(3) {
           order: 2;
           padding-top: 0;
           font-weight: 400;
